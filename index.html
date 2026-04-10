@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css/style.css">
+    <script defer src="/java/script.js"></script>
+    <title>Human Centered Design</title>
+</head>
+<body data-fontsize="normal">
+    <div class="topbar">
+      <button id="connect" class="small-btn">Connect</button>
+      <button id="disconnect" class="small-btn" disabled>Disconnect</button>
+      <div id="values">X: -- Y: -- Button: --</div>
+    </div>
+  
+    <main>
+      <section id="intro" class="intro-screen">
+        <h1>Welkom bij Roger’s Leesruimte</h1>
+        <p class="intro-text">
+          Hallo, welkom op deze site. Je hebt een joystick nodig. Met de joystick beweeg je door de website.
+          Gebruik omhoog, omlaag, links of rechts om te navigeren en druk op de knop om te selecteren.
+        </p>
+        <button id="startBtn">Ga verder</button>
+      </section>
+  
+      <div class="section-title">Hoofdmenu</div>
+  
+      <ul class="menu-list" id="menuList">
+        <li class="menu-item active" data-name="Annotaties" data-target="annotaties">
+          <a class="menu-card" href="#annotaties">Annotaties</a>
+        </li>
+        <li class="menu-item" data-name="Boeken" data-target="boeken">
+          <a class="menu-card" href="#boeken">Boeken</a>
+        </li>
+        <li class="menu-item" data-name="Recente geschiedenis" data-target="geschiedenis">
+          <a class="menu-card" href="#geschiedenis">Recente geschiedenis</a>
+        </li>
+        <li class="menu-item" data-name="Instellingen" data-target="instellingen">
+          <a class="menu-card" href="#instellingen">Instellingen</a>
+        </li>
+      </ul>
+  
+      <section id="annotaties" class="content-panel">
+        <h2>Annotaties</h2>
+        <p>Hier kunnen gebruikers notities toevoegen of bekijken.</p>
+      </section>
+  
+      <section id="boeken" class="content-panel">
+        <h2>Boeken</h2>
+        <p>Hier kunnen gebruikers door boeken bladeren.</p>
+      </section>
+  
+      <section id="geschiedenis" class="content-panel">
+        <h2>Recente geschiedenis</h2>
+        <p>Hier staat wat eerder bekeken of gelezen is.</p>
+      </section>
+  
+      <section id="instellingen" class="content-panel">
+        <h2>Instellingen</h2>
+        <p>Hier kunnen contrast en tekstgrootte aangepast worden.</p>
+      </section>
+    </main>
+  
+    <div class="accessibility-controls">
+      <p>Weergave aanpassen</p>
+      <div class="control-group">
+        <button type="button" onclick="setContrast('default')">Normaal</button>
+        <button type="button" onclick="setContrast('high')">Hoog contrast</button>
+        <button type="button" onclick="setContrast('soft')">Zacht contrast</button>
+      </div>
+      <div class="control-group">
+        <button type="button" onclick="setFontSize('normal')">A</button>
+        <button type="button" onclick="setFontSize('large')">A+</button>
+        <button type="button" onclick="setFontSize('xlarge')">A++</button>
+      </div>
+    </div>
+</body>
+
+</html>
